@@ -1,3 +1,46 @@
-# DeenAlo APK Releases
+<div align="center">
+  <img src="assets/app-icon.png" alt="DeenAlo App Icon" width="112" height="112" />
+  <h1>DeenAlo (দ্বীনের আলো)</h1>
+  <p><strong>দৈনন্দিন ইসলামিক জীবনসঙ্গী — অফিশিয়াল Android অ্যাপ</strong></p>
+  <p>
+    <a href="https://github.com/shanzfy/deenalo/releases/download/v1.0.25/DeenAlo-v1.0.25.apk">
+      <img src="https://img.shields.io/badge/Download_APK-v1.0.25_(10.50_MB)-059669?style=for-the-badge&logo=android&logoColor=white" alt="Download DeenAlo APK" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/shanzfy/deenalo/releases">
+      <img src="https://img.shields.io/badge/All_Releases-v1.0.25-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" />
+    </a>
+  </p>
+</div>
 
-Official Android APK releases for DeenAlo.
+---
+
+## 📱 সর্বশেষ রিলিজ তথ্য
+
+| তথ্য | বিবরণ |
+| :--- | :--- |
+| **সর্বশেষ ভার্সন** | `v1.0.25` (Build `26`) |
+| **ফাইল সাইজ** | 10.50 MB |
+| **প্রকাশের তারিখ** | 08 Dec 2026 |
+| **সর্বশেষ পরিবর্তন** | fix(workflow): refactor release script and improve repo parsing  |
+| **অ্যান্ড্রয়েড সংস্করণ** | Android 7.0 (API 24) বা এর পরবর্তী |
+
+> 📥 **সরাসরি ডাউনলোড লিঙ্ক:** [**`DeenAlo-v1.0.25.apk` ডাউনলোড করতে এখানে ক্লিক করুন**](https://github.com/shanzfy/deenalo/releases/download/v1.0.25/DeenAlo-v1.0.25.apk)
+
+---
+
+## ✨ অ্যাপের প্রধান সুবিধাসমূহ
+
+- **🕌 নামাজের সময়সূচী ও কিবলা কম্পাস:** বাংলাদেশের ৬৪ জেলার সঠিক ওয়াক্ত, পরবর্তী ওয়াক্তের লাইভ কাউন্টডাউন, সেহরি ও ইফতারের সময়সূচী।
+- **📖 আল-কুরআন ও বাংলা অনুসন্ধান:** ১১৪ সূরার নূরানী আরবি, সহজ বাংলা অর্থ, অডিও তিলাওয়াত এবং যেকোনো বাংলা শব্দ লিখে আয়াত খোঁজার শক্তিশালী সার্চ টুল।
+- **📚 হাদীস ও ইসলামিক বই:** সহীহ বুখারী, সকাল-সন্ধ্যার দৈনন্দিন আমল এবং **হিসনুল মুসলিম [মুসলিমের দুর্গ]** সম্পূর্ণ বই অফলাইন রিডার।
+- **📿 প্রয়োজনীয় ইসলামিক টুলস:** ডিজিটাল তাসবিহ কাউন্টার, যাকাত ক্যালকুলেটর, আল্লাহর ৯৯টি গুণবাচক নাম (আসমাউল হুসনা), দোয়া ভাণ্ডার ও হিজরি ক্যালেন্ডার।
+- **🔄 ইন-অ্যাপ অটো আপডেট:** অ্যাপের নতুন কোনো ভার্সন এলে অ্যাপ চালু করলেই **আপডেট করুন (Update)** ও **পরে (Later)** অপশন দেখতে পাবেন এবং অ্যাপের ভেতর থেকেই সরাসরি ডাউনলোড করে আপডেট করা যাবে।
+
+---
+
+## 🚀 ইনস্টলেশন ও আপডেট নির্দেশিকা
+
+1. উপরের **Download APK** বাটনে ক্লিক করে `DeenAlo-v1.0.25.apk` ফাইলটি ডাউনলোড করুন।
+2. ডাউনলোড সম্পন্ন হলে নোটিফিকেশন থেকে ফাইলে ট্যাপ করে **Install** চাপুন (ফোনে প্রথমবার হলে *Install unknown apps* পারমিশন অন করুন)।
+3. পরবর্তীতে অ্যাপে কোনো নতুন ফিচার বা আপডেট আসলে অ্যাপ চালু করলেই স্বয়ংক্রিয়ভাবে স্ক্রিনে আপডেট পপআপ চলে আসবে।
