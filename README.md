@@ -3,12 +3,12 @@
   <h1>DeenAlo (দ্বীনের আলো)</h1>
   <p><strong>দৈনন্দিন ইসলামিক জীবনসঙ্গী — অফিশিয়াল Android অ্যাপ</strong></p>
   <p>
-    <a href="https://github.com/shanzfy/deenalo/releases/download/v1.0.28/DeenAlo-v1.0.28.apk">
-      <img src="https://img.shields.io/badge/Download_APK-v1.0.28_(18.13_MB)-059669?style=for-the-badge&logo=android&logoColor=white" alt="Download DeenAlo APK" />
+    <a href="https://github.com/shanzfy/deenalo/releases/download/v1.0.29/DeenAlo-v1.0.29.apk">
+      <img src="https://img.shields.io/badge/Download_APK-v1.0.29_(18.15_MB)-059669?style=for-the-badge&logo=android&logoColor=white" alt="Download DeenAlo APK" />
     </a>
     &nbsp;
     <a href="https://github.com/shanzfy/deenalo/releases">
-      <img src="https://img.shields.io/badge/All_Releases-v1.0.28-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" />
+      <img src="https://img.shields.io/badge/All_Releases-v1.0.29-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" />
     </a>
   </p>
 </div>
@@ -19,13 +19,13 @@
 
 | তথ্য | বিবরণ |
 | :--- | :--- |
-| **সর্বশেষ ভার্সন** | `v1.0.28` (Build `29`) |
-| **ফাইল সাইজ** | 18.13 MB |
-| **প্রকাশের তারিখ** | 10 Dec 2026 |
-| **সর্বশেষ পরিবর্তন** | feat(android): reduce APK size and optimize font and updates  |
+| **সর্বশেষ ভার্সন** | `v1.0.29` (Build `30`) |
+| **ফাইল সাইজ** | 18.15 MB |
+| **প্রকাশের তারিখ** | 11 Dec 2026 |
+| **সর্বশেষ পরিবর্তন** | feat(ui): update navigation styles and enhance audio player UI  |
 | **অ্যান্ড্রয়েড সংস্করণ** | Android 7.0 (API 24) বা এর পরবর্তী |
 
-> 📥 **সরাসরি ডাউনলোড লিঙ্ক:** [**`DeenAlo-v1.0.28.apk` ডাউনলোড করতে এখানে ক্লিক করুন**](https://github.com/shanzfy/deenalo/releases/download/v1.0.28/DeenAlo-v1.0.28.apk)
+> 📥 **সরাসরি ডাউনলোড লিঙ্ক:** [**`DeenAlo-v1.0.29.apk` ডাউনলোড করতে এখানে ক্লিক করুন**](https://github.com/shanzfy/deenalo/releases/download/v1.0.29/DeenAlo-v1.0.29.apk)
 
 ---
 
@@ -41,6 +41,6 @@
 
 ## 🚀 ইনস্টলেশন ও আপডেট নির্দেশিকা
 
-1. উপরের **Download APK** বাটনে ক্লিক করে `DeenAlo-v1.0.28.apk` ফাইলটি ডাউনলোড করুন।
+1. উপরের **Download APK** বাটনে ক্লিক করে `DeenAlo-v1.0.29.apk` ফাইলটি ডাউনলোড করুন।
 2. ডাউনলোড সম্পন্ন হলে নোটিফিকেশন থেকে ফাইলে ট্যাপ করে **Install** চাপুন (ফোনে প্রথমবার হলে *Install unknown apps* পারমিশন অন করুন)।
 3. পরবর্তীতে অ্যাপে কোনো নতুন ফিচার বা আপডেট আসলে অ্যাপ চালু করলেই স্বয়ংক্রিয়ভাবে স্ক্রিনে আপডেট পপআপ চলে আসবে।
